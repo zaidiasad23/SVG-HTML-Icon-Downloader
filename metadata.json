@@ -1,0 +1,6 @@
+{
+  "name": "SVG & HTML Icon Downloader",
+  "description": "An interactive utility to paste SVG or HTML code, customize canvas styles, preview instantly, and download as PNG or SVG format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
